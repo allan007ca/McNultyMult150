@@ -1,0 +1,24 @@
+ __  __     __   __     __     ______   __  __    
+/\ \/\ \   /\ "-.\ \   /\ \   /\__  _\ /\ \_\ \   
+\ \ \_\ \  \ \ \-.  \  \ \ \  \/_/\ \/ \ \____ \  
+ \ \_____\  \ \_\\"\_\  \ \_\    \ \_\  \/\_____\ 
+  \/_____/   \/_/ \/_/   \/_/     \/_/   \/_____/                       
+                                                                                                                                                                  
+
+
+A. Add multiple finish zones. See if you can place them in a way that offers the player more choices. For example, a dangerous shortcut route vs an easy but lengthier one.
+
+One finishing zone is straight behind the spawn, and the other is located at the bottom of the map. My quiz was initially an animal quiz, but after realizing it did not fit, it was replaced with a planet quiz as my theme is space sci fi. 
+
+B. Modify the level to have more, and different hazards. (At least 2 new hazards that are not water.)
+
+My map has fall hazards, electrical floor panel hazards, and a quiz hazard. 
+
+C. Modify the game to include an element of verticality in your game to make use of the jumping mechanic! (spacebar to jump)
+
+My game has parkour sections to make the player jump their way to victory. 
+
+D. Modify the sky and textures to create a world based on your theme.
+ 
+I modified the sky to look like space. Furthermore, I added several textures. For floor panels I used an image from https://in.pinterest.com/pin/689543392998087151/, and for walls I used http://scmapdb.wikidot.com/printer--friendly/wad:majestic. I made the quiz section by creating a texture from a screen shot. 
+
